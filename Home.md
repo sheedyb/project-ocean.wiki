@@ -5,7 +5,7 @@ Contents:
 - [Page2](https://github.com/sheedyb/project-ocean/wiki/Page2)
 - [Page3](https://github.com/sheedyb/project-ocean/wiki/Page3)
 
-Paragraph1
+Paragraph1: Talking about [Page1](page1) in paragraph1.
 
 Paragraph2
 
