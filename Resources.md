@@ -8,6 +8,10 @@ Raw Resources are typically found in the game world and are harvested by the pla
 
 Manufactured resources are crafted from other raw resources. Recipes for manufactured resources often requiring a specific [tool](Tools) or [workstation](Workstations).
 
+Resources can come from many different sources. 
+- Respawning node based systems like Ark, Conan, Stranded Deep, Volcanoids.
+- Player created structures such as farms or bee hives.
+
 ## Resources:
 
 
@@ -19,7 +23,23 @@ Manufactured resources are crafted from other raw resources. Recipes for manufac
 - Logs
 - Boards
 - Kindling
-- Pants
+- Clay
+- Coconut
+- Container Panel
+- Corrugated Scrap
+- Driftwood Pile
+- Fibrous Leaves
+- Stone Tool
+- Fish
+- Lashing
+- Leather
+- Palm Frond
+- Plank Scrap
+- Rawhide
+- Rock
+- Cloth
+- Water Still
+- Wood Stick
 
 
 ### Raft:
