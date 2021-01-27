@@ -1,4 +1,4 @@
-### [Home](Home) -> [Detailed Design](DetailedDesign) -> Resources
+## [Home](Home) -> [Detailed Design](DetailedDesign) -> Resources
 
 ## Resource Overview:
 
